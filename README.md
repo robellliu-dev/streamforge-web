@@ -88,3 +88,9 @@ StreamForge is composed of multiple services:
 ## License
 
 MIT
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-15
